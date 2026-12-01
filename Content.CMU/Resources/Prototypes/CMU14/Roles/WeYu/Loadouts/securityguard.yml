@@ -37,12 +37,6 @@
 
 - type: loadout
   id: WYJumpsuitVeteranPMCCorporateLeadAU14
-  effects:
-  - !type:JobRequirementLoadoutEffect
-    requirement:
-      !type:RoleTimeRequirement
-      role: AU14JobWYGuard
-      time: 180000 # 50 hours
   equipment:
     jumpsuit: AU14JumpsuitVeteranPMCCorporateLead
 
@@ -73,24 +67,17 @@
     head: RMCArmorHelmetPMCKutjevoSecurity
 
 - type: loadout
+  id: WYArmorHelmetM2CRHAU14
+  equipment:
+    head: AU14WYCSORiotHelmet
+
+- type: loadout
   id: WYLeadCorporateSecurityCapAU14
-  effects:
-  - !type:JobRequirementLoadoutEffect
-    requirement:
-      !type:RoleTimeRequirement
-      role: AU14JobWYGuard
-      time: 180000 # 50 hours
   equipment:
     head: AU14LeadCSOCap
 
 - type: loadout
   id: WYLeadCorporateSecurityTacticalCapAU14
-  effects:
-  - !type:JobRequirementLoadoutEffect
-    requirement:
-      !type:RoleTimeRequirement
-      role: AU14JobWYGuard
-      time: 180000 # 50 hours
   equipment:
     head: AU14CSOTacCap
 
@@ -102,11 +89,5 @@
 
 - type: loadout
   id: WYArmorM2A1CCorporateSecurityAU14
-  effects:
-  - !type:JobRequirementLoadoutEffect
-    requirement:
-      !type:RoleTimeRequirement
-      role: AU14JobWYGuard
-      time: 180000 # 50 hours
   equipment:
     outerClothing: AU14M2A1LeadSecOffVest

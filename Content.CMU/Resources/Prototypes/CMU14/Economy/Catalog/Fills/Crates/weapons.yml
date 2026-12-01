@@ -33,17 +33,6 @@
 # WY SEC
 
 - type: entity
-  id: CMUCrateNSG23
-  parent: RMCCrateWeapons
-  name: NSG-23 rifle crate
-  description: A crate containing one NSG-23 rifle.
-  components:
-  - type: StorageFill
-    contents:
-    - id: RMCWeaponRifleSSG45
-      amount: 1
-
-- type: entity
   id: CMUCrateNSG23Magazine
   parent: RMCCrateAmmo
   name: NSG-23 magazine crate
@@ -68,6 +57,28 @@
       amount: 2
 
 - type: entity
+  id: CMUCrateM54CMK1
+  parent: RMCCrateWeapons
+  name: M41A MK1 rifle crate
+  description: A crate containing one M41A MK1 pulse rifle with one standard magazine.
+  components:
+  - type: StorageFill
+    contents:
+    - id: RMCWeaponRifleM54CMK1
+      amount: 1
+
+- type: entity
+  id: CMUCrateNSG23
+  parent: RMCCrateWeapons
+  name: NSG-23 assault rifle crate
+  description: A crate containing one NSG-23 assault rifle with an installed underbarrel flamethrower and one magazine.
+  components:
+  - type: StorageFill
+    contents:
+    - id: RMCWeaponRifleSSG45NoLock
+      amount: 1
+
+- type: entity
   id: CMUCrateP90Mags
   parent: RMCCrateWeapons
   name: FN P90 magazine crate
@@ -90,6 +101,72 @@
       amount: 3
 
 - type: entity
+  id: CMUCrateM54CMK1Mags
+  parent: RMCCrateAmmo
+  name: M41A MK1 magazine crate (4x FMJ)
+  description: A crate containing four standard M41A MK1 magazines.
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMMagazineRifleM54CMK1
+      amount: 4
+
+- type: entity
+  id: CMUCrateM54CMK1APMags
+  parent: RMCCrateAmmo
+  name: M41A MK1 AP magazine crate (2x AP)
+  description: A crate containing two M41A MK1 AP magazines.
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMMagazineRifleM54CMK1AP
+      amount: 2
+
+- type: entity
+  id: CMUCrateM54CMK1RubberMags
+  parent: RMCCrateAmmo
+  name: M41A MK1 rubber magazine crate (2x rubber)
+  description: A crate containing two M41A MK1 rubber magazines.
+  components:
+  - type: StorageFill
+    contents:
+    - id: CMU14MagazineRifleM54CMK1Rubber
+      amount: 2
+
+- type: entity
+  id: CMUCrateF44AAMags
+  parent: RMCCrateAmmo
+  name: F44AA magazine crate (2x FMJ)
+  description: A crate containing two standard F44AA magazines.
+  components:
+  - type: StorageFill
+    contents:
+    - id: AU14MagazineRifleF44AA
+      amount: 2
+
+- type: entity
+  id: CMUCrateNSG23APMags
+  parent: RMCCrateAmmo
+  name: NSG-23 AP magazine crate (2x AP)
+  description: A crate containing two NSG-23 AP magazines.
+  components:
+  - type: StorageFill
+    contents:
+    - id: RMCMagazineRifleSSG45AP
+      amount: 2
+
+- type: entity
+  id: CMUCrateNSG23HEAPMags
+  parent: RMCCrateAmmo
+  name: NSG-23 HEAP magazine crate (2x HEAP)
+  description: A crate containing two NSG-23 HEAP magazines.
+  components:
+  - type: StorageFill
+    contents:
+    - id: RMCMagazineRifleSSG45HEAP
+      amount: 2
+
+- type: entity
   id: CMUCrateWYSentry
   parent: RMCCrateWeapons
   name: 512-M mini sentry crate
@@ -97,7 +174,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: RMCSentryMiniWeYa
+    - id: CMUSentryMiniWeYu
       amount: 1
     - id: RMCSentryLaptop
       amount: 1

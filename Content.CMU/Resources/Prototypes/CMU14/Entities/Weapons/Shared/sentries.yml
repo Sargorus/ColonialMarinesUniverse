@@ -1,16 +1,20 @@
 - type: entity
-  parent: RMCSentryOmni
-  id: AU14SentryOmniWeYu
-  name: WY 571-D omnidirectional sentry gun
-  description: A Weyland-Yutani-configured 571-D sentry gun. Its locked corporate IFF recognizes Weyland-Yutani personnel, security, synthetics, contractors, and private military forces.
+  parent: RMCSentryMiniWeYa
+  id: CMUSentryMiniWeYu # CMU14
   components:
   - type: UserIFF
     factions:
     - FactionWEYU
   - type: EntityIFF
-  - type: Tag
-    tags:
-    - RMCSentryWeYa
+  # CMU14: detection range 6.0.
+  - type: HTN
+    blackboard:
+      SoundTargetInLOS: !type:SoundPathSpecifier
+        path: /Audio/Effects/double_beep.ogg
+      VisionRadius: !type:Single
+        6.0
+      AggroVisionRadius: !type:Single
+        6.0
   - type: SentryTargeting
     lockedFriendlyFactions:
     - AUWeYu
@@ -21,6 +25,7 @@
     deployedFriendlyFactions:
     - AUWeYu
     - WeYa
+
 - type: entity
   parent: RMCTurretAlmayer
   id: AU14TurretAlmayerWeYu

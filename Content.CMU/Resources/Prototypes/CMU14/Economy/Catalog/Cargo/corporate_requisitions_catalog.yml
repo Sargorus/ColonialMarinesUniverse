@@ -45,36 +45,26 @@
         crate: RMCCrateReplacementLights
     - name: WEYSEC Gear
       entries:
-      - cost: 50
-        crate: AU14AttachmentTwoPointSling
-      - cost: 150
-        crate: AU14PVEHandsInsulatedBlackMarine
-      - cost: 250
-        crate: RMCArmorHelmetPMCBlack
-      - cost: 500
-        crate: CMUArmorProdigyFlakVest
+      - cost: 600
+        crate: CMUWYSecurityBarrier
       - cost: 700
         crate: CMUCrateBiosuitWYTSSArmor
-      - cost: 550
-        crate: CMUCrateM2CorporateSecurityVest
-      - cost: 2500
-        crate: CMUCrateM2A1BCorporateSecurityVest
-        stockReplenishDelay: 1500
-      - cost: 500
-        crate: CMUCrateM2CRH
-      - cost: 150
-        crate: RMCCrateClothingMagazinePouchesLargePMC
-      - cost: 150
-        crate: RMCBeltPMC
-        cmuFactionVendorItem: true
+      - cost: 300
+        crate: RMCAttachmentLaserSight
+      - cost: 400
+        crate: RMCAttachmentAngledGrip
+      - cost: 400
+        crate: RMCAttachmentU7UnderbarrelShotgun
+      - cost: 700
+        crate: RMCAttachmentS42xTelescopicMiniscope
     - name: WEYSEC Weapons
       entries:
-      - cost: 4500
-        crate: CMUCrateNSG23
       - cost: 1500
         crate: CMUCrateP90
-      - cost: 1500
-        crate: CMUGunCaseRifleNSG23
+      - cost: 2000
+        crate: CMUCrateM54CMK1
+      - cost: 1700
+        crate: CMUCrateNSG23
       - cost: 4500
         crate: CMUCrateWYSentry
     - name: WEYSEC Ammo
@@ -83,10 +73,26 @@
         crate: CMUCrateNSG23Magazine
       - cost: 750
         crate: CMUCrateP90Mags
-      - cost: 2250
+      - cost: 1500
         crate: CMUCrateP90APMags
       - cost: 1500
         crate: CMUCrateWYSentryAmmo
+      - cost: 500
+        crate: CMUCrateM54CMK1Mags
+      - cost: 500
+        crate: CMUCrateM54CMK1APMags
+      - cost: 500
+        crate: CMUCrateM54CMK1RubberMags
+      - cost: 500
+        crate: CMUCrateF44AAMags
+      - cost: 500
+        crate: CMUCrateNSG23APMags
+      - cost: 600
+        crate: CMUCrateNSG23HEAPMags
+      - cost: 600
+        crate: CMUCrateMagazineM96S
+      - cost: 700
+        crate: CMUCrateMagazineML66A
     - name: Weyland-Yutani Research
       entries:
       # XRF crates are added via code

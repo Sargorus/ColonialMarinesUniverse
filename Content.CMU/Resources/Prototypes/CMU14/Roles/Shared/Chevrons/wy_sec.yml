@@ -85,5 +85,5 @@
       sprite: CMU14/Clothing/Accessory/Chevrons/universal.rsi
       state: equipped-ranks_flagofficer
   - type: RankChanger
-    rank: AU14RankWYSecurityOfficerChief
+    rank: AU14RankWYSecurityOfficerVeteran
     override: true

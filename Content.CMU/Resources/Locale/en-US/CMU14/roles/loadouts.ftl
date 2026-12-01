@@ -37,6 +37,8 @@ au14-loadout-group-corporate-jumpsuit = Corporate Uniforms
 au14-loadout-group-corporate-footwear = Corporate Shoes
 au14-loadout-group-corporate-headwear = Corporate Headwear
 au14-loadout-group-corporate-armor = Corporate Armor
+au14-loadout-group-corporate-handyman-affiliation = ID card affiliation
+au14-loadout-group-corporate-handyman-jumpsuit = Work uniform
 
 au14-loadout-group-military-hats = Military hats
 au14-loadout-group-military-jumpsuit = Military fatigues
@@ -64,3 +66,5 @@ cmu-loadout-group-detective-sidearm = Sidearm
 cmu-loadout-group-marshal-sidearm = Sidearm
 cmu-loadout-group-nspa-inspector-sidearm = Sidearm
 cmu-global-loadout-button = Global loadout
+
+cmu-loadout-group-liaison-ties = Ties
